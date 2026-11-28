@@ -2,9 +2,9 @@
   "source": "NOAA National Data Buoy Center (NDBC)",
   "source_metadata": "https://www.ndbc.noaa.gov/activestations.xml",
   "source_realtime_directory": "https://www.ndbc.noaa.gov/data/realtime2/",
-  "generated_at_utc": "2026-11-28T07:53:04+00:00",
+  "generated_at_utc": "2026-11-28T20:07:31+00:00",
   "method": "Active-station XML provides station coordinates. Variable availability is based on numeric, non-missing readings in the last 12 records of each current real-time .txt feed. Spectral .spec availability is recorded separately. This indicates recent observed values, not guaranteed continuous sensor availability.",
-  "count": 345,
+  "count": 344,
   "stations": [
     {
       "id": "46078",
@@ -6224,34 +6224,6 @@
       "source": "NOAA NDBC",
       "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=31003",
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/31003.txt"
-    },
-    {
-      "id": "51205",
-      "name": "Pauwela, Maui, HI (187)",
-      "owner": "Pacific Islands Ocean Observing System",
-      "latitude": 21.018,
-      "longitude": -156.421,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": true,
-      "has_wind_data": false,
-      "has_wind_speed": false,
-      "has_wind_direction": false,
-      "has_wind_gust": false,
-      "wave_variables": [
-        "APD",
-        "DPD",
-        "MWD",
-        "WVHT"
-      ],
-      "wind_variables": [],
-      "has_spectral_wave_feed": true,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=51205",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/51205.txt"
     },
     {
       "id": "51211",
