@@ -2,9 +2,9 @@
   "source": "NOAA National Data Buoy Center (NDBC)",
   "source_metadata": "https://www.ndbc.noaa.gov/activestations.xml",
   "source_realtime_directory": "https://www.ndbc.noaa.gov/data/realtime2/",
-  "generated_at_utc": "2026-12-06T20:34:09+00:00",
+  "generated_at_utc": "2026-12-07T08:18:05+00:00",
   "method": "Active-station XML provides station coordinates. Variable availability is based on numeric, non-missing readings in the last 12 records of each current real-time .txt feed. Spectral .spec availability is recorded separately. This indicates recent observed values, not guaranteed continuous sensor availability.",
-  "count": 332,
+  "count": 331,
   "stations": [
     {
       "id": "46078",
@@ -299,14 +299,16 @@
       "latitude": 39.223,
       "longitude": -76.528,
       "has_wave_feed": true,
-      "has_significant_wave_height": false,
+      "has_significant_wave_height": true,
       "has_wave_period": false,
       "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
-      "wave_variables": [],
+      "wave_variables": [
+        "WVHT"
+      ],
       "wind_variables": [
         "GST",
         "WDIR",
@@ -728,15 +730,18 @@
       "owner": "Northeastern Regional Association of Coastal Ocean Observing Systems",
       "latitude": 43.179,
       "longitude": -70.426,
-      "has_wave_feed": false,
-      "has_significant_wave_height": false,
-      "has_wave_period": false,
+      "has_wave_feed": true,
+      "has_significant_wave_height": true,
+      "has_wave_period": true,
       "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
-      "wave_variables": [],
+      "wave_variables": [
+        "DPD",
+        "WVHT"
+      ],
       "wind_variables": [
         "GST",
         "WDIR",
@@ -934,16 +939,12 @@
       "has_significant_wave_height": false,
       "has_wave_period": false,
       "has_wave_direction": false,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": true,
+      "has_wind_data": false,
+      "has_wind_speed": false,
+      "has_wind_direction": false,
+      "has_wind_gust": false,
       "wave_variables": [],
-      "wind_variables": [
-        "GST",
-        "WDIR",
-        "WSPD"
-      ],
+      "wind_variables": [],
       "has_spectral_wave_feed": false,
       "has_standard_feed": true,
       "recent_rows_checked": 12,
@@ -1553,6 +1554,7 @@
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
+        "DPD",
         "MWD",
         "WVHT"
       ],
@@ -2285,36 +2287,6 @@
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/44056.txt"
     },
     {
-      "id": "45220",
-      "name": "Dunkirk Buoy",
-      "owner": "SUNY Buffalo State University",
-      "latitude": 42.561,
-      "longitude": -79.432,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": true,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": false,
-      "wave_variables": [
-        "DPD",
-        "MWD",
-        "WVHT"
-      ],
-      "wind_variables": [
-        "WDIR",
-        "WSPD"
-      ],
-      "has_spectral_wave_feed": true,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=45220",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45220.txt"
-    },
-    {
       "id": "62050",
       "name": "E1",
       "owner": "UK Met Office",
@@ -2566,14 +2538,13 @@
       "longitude": -86.588,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
-      "has_wave_period": true,
+      "has_wave_period": false,
       "has_wave_direction": true,
       "has_wind_data": false,
       "has_wind_speed": false,
       "has_wind_direction": false,
       "has_wind_gust": false,
       "wave_variables": [
-        "DPD",
         "MWD",
         "WVHT"
       ],
@@ -5009,13 +4980,15 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": false,
+      "has_wave_direction": true,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
+        "DPD",
+        "MWD",
         "WVHT"
       ],
       "wind_variables": [
@@ -8109,14 +8082,13 @@
       "longitude": -76.257,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
-      "has_wave_period": true,
+      "has_wave_period": false,
       "has_wave_direction": false,
       "has_wind_data": false,
       "has_wind_speed": false,
       "has_wind_direction": false,
       "has_wind_gust": false,
       "wave_variables": [
-        "DPD",
         "WVHT"
       ],
       "wind_variables": [],
@@ -9347,7 +9319,7 @@
       "has_wave_direction": true,
       "has_wind_data": true,
       "has_wind_speed": true,
-      "has_wind_direction": true,
+      "has_wind_direction": false,
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
@@ -9357,7 +9329,6 @@
       ],
       "wind_variables": [
         "GST",
-        "WDIR",
         "WSPD"
       ],
       "has_spectral_wave_feed": true,
@@ -9408,15 +9379,13 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
-        "DPD",
-        "MWD",
         "WVHT"
       ],
       "wind_variables": [
