@@ -2,7 +2,7 @@
   "source": "NOAA National Data Buoy Center (NDBC)",
   "source_metadata": "https://www.ndbc.noaa.gov/activestations.xml",
   "source_realtime_directory": "https://www.ndbc.noaa.gov/data/realtime2/",
-  "generated_at_utc": "2026-12-25T22:58:09+00:00",
+  "generated_at_utc": "2026-12-26T05:56:12+00:00",
   "method": "Active-station XML provides station coordinates. Variable availability is based on numeric, non-missing readings in the last 12 records of each current real-time .txt feed. Spectral .spec availability is recorded separately. This indicates recent observed values, not guaranteed continuous sensor availability.",
   "count": 313,
   "stations": [
@@ -272,14 +272,13 @@
       "longitude": -76.528,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
-      "has_wave_period": true,
+      "has_wave_period": false,
       "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
-        "DPD",
         "WVHT"
       ],
       "wind_variables": [
@@ -1675,15 +1674,13 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_wave_direction": false,
       "has_wind_data": false,
       "has_wind_speed": false,
       "has_wind_direction": false,
       "has_wind_gust": false,
       "wave_variables": [
         "APD",
-        "DPD",
-        "MWD",
         "WVHT"
       ],
       "wind_variables": [],
@@ -2572,15 +2569,13 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_wave_direction": false,
       "has_wind_data": false,
       "has_wind_speed": false,
       "has_wind_direction": false,
       "has_wind_gust": false,
       "wave_variables": [
         "APD",
-        "DPD",
-        "MWD",
         "WVHT"
       ],
       "wind_variables": [],
@@ -3009,14 +3004,13 @@
       "longitude": -76.415,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
-      "has_wave_period": true,
+      "has_wave_period": false,
       "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
-        "DPD",
         "WVHT"
       ],
       "wind_variables": [
@@ -3517,8 +3511,8 @@
       "id": "44027",
       "name": "Jonesport, ME - 20 NM SE of Jonesport, ME",
       "owner": "NDBC",
-      "latitude": 44.1723,
-      "longitude": -67.7098,
+      "latitude": 44.1678,
+      "longitude": -67.6611,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
@@ -4628,8 +4622,8 @@
       "id": "41044",
       "name": "NE ST MARTIN - 330 NM NE St Martin Is",
       "owner": "NDBC",
-      "latitude": 21.6903,
-      "longitude": -58.7779,
+      "latitude": 21.7059,
+      "longitude": -58.795,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
@@ -5459,18 +5453,14 @@
       "latitude": 35.725,
       "longitude": -74.853,
       "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_significant_wave_height": false,
+      "has_wave_period": false,
+      "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": false,
-      "wave_variables": [
-        "DPD",
-        "MWD",
-        "WVHT"
-      ],
+      "wave_variables": [],
       "wind_variables": [
         "WDIR",
         "WSPD"
@@ -5688,15 +5678,13 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
-        "DPD",
-        "MWD",
         "WVHT"
       ],
       "wind_variables": [
@@ -6368,19 +6356,14 @@
       "latitude": 32.504,
       "longitude": -118.029,
       "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_significant_wave_height": false,
+      "has_wave_period": false,
+      "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
-      "wave_variables": [
-        "APD",
-        "DPD",
-        "MWD",
-        "WVHT"
-      ],
+      "wave_variables": [],
       "wind_variables": [
         "GST",
         "WDIR",
@@ -6409,7 +6392,6 @@
       "has_wind_gust": true,
       "wave_variables": [
         "APD",
-        "DPD",
         "MWD",
         "WVHT"
       ],
@@ -7797,15 +7779,13 @@
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
-      "has_wave_direction": true,
+      "has_wave_direction": false,
       "has_wind_data": false,
       "has_wind_speed": false,
       "has_wind_direction": false,
       "has_wind_gust": false,
       "wave_variables": [
         "APD",
-        "DPD",
-        "MWD",
         "WVHT"
       ],
       "wind_variables": [],
@@ -8816,8 +8796,8 @@
       "id": "42057",
       "name": "Western Caribbean - 195 NM WSW of Negril, Jamaica",
       "owner": "NDBC",
-      "latitude": 17.6648,
-      "longitude": -83.3858,
+      "latitude": 17.6797,
+      "longitude": -83.4578,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
@@ -9051,14 +9031,13 @@
       "longitude": -76.266,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
-      "has_wave_period": true,
+      "has_wave_period": false,
       "has_wave_direction": false,
       "has_wind_data": true,
       "has_wind_speed": true,
       "has_wind_direction": true,
       "has_wind_gust": true,
       "wave_variables": [
-        "DPD",
         "WVHT"
       ],
       "wind_variables": [
