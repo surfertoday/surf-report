@@ -2,9 +2,9 @@
   "source": "NOAA National Data Buoy Center (NDBC)",
   "source_metadata": "https://www.ndbc.noaa.gov/activestations.xml",
   "source_realtime_directory": "https://www.ndbc.noaa.gov/data/realtime2/",
-  "generated_at_utc": "2026-12-28T06:41:09+00:00",
+  "generated_at_utc": "2026-12-28T22:30:18+00:00",
   "method": "Active-station XML provides station coordinates. Variable availability is based on numeric, non-missing readings in the last 12 records of each current real-time .txt feed. Spectral .spec availability is recorded separately. This indicates recent observed values, not guaranteed continuous sensor availability.",
-  "count": 305,
+  "count": 301,
   "stations": [
     {
       "id": "46078",
@@ -1967,36 +1967,6 @@
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/62124.txt"
     },
     {
-      "id": "45026",
-      "name": "Cook Nuclear Plant Buoy, Stevensville, MI",
-      "owner": "Limno Tech",
-      "latitude": 41.982,
-      "longitude": -86.619,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": false,
-      "has_wave_direction": true,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": true,
-      "wave_variables": [
-        "MWD",
-        "WVHT"
-      ],
-      "wind_variables": [
-        "GST",
-        "WDIR",
-        "WSPD"
-      ],
-      "has_spectral_wave_feed": true,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=45026",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45026.txt"
-    },
-    {
       "id": "46266",
       "name": "Del Mar Nearshore, CA (153)",
       "owner": "U.S. Army Corps of Engineers",
@@ -3450,8 +3420,8 @@
       "id": "44027",
       "name": "Jonesport, ME - 20 NM SE of Jonesport, ME",
       "owner": "NDBC",
-      "latitude": 44.0307,
-      "longitude": -67.7881,
+      "latitude": 44.016,
+      "longitude": -67.9657,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
@@ -4502,8 +4472,8 @@
       "id": "41044",
       "name": "NE ST MARTIN - 330 NM NE St Martin Is",
       "owner": "NDBC",
-      "latitude": 21.7083,
-      "longitude": -58.9506,
+      "latitude": 21.7034,
+      "longitude": -58.9801,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
@@ -4805,36 +4775,6 @@
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45212.txt"
     },
     {
-      "id": "45002",
-      "name": "NORTH MICHIGAN- Halfway between North Manitou and Washington Islands.",
-      "owner": "NDBC",
-      "latitude": 45.344,
-      "longitude": -86.411,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": false,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": true,
-      "wave_variables": [
-        "APD",
-        "WVHT"
-      ],
-      "wind_variables": [
-        "GST",
-        "WDIR",
-        "WSPD"
-      ],
-      "has_spectral_wave_feed": true,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=45002",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45002.txt"
-    },
-    {
       "id": "46184",
       "name": "North Nomad",
       "owner": "Environment and Climate Change Canada",
@@ -5015,36 +4955,6 @@
       "source": "NOAA NDBC",
       "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=51101",
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/51101.txt"
-    },
-    {
-      "id": "45159",
-      "name": "NW Lake Ontario Ajax",
-      "owner": "Environment and Climate Change Canada",
-      "latitude": 43.77,
-      "longitude": -78.98,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": false,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": true,
-      "wave_variables": [
-        "DPD",
-        "WVHT"
-      ],
-      "wind_variables": [
-        "GST",
-        "WDIR",
-        "WSPD"
-      ],
-      "has_spectral_wave_feed": false,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=45159",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45159.txt"
     },
     {
       "id": "48400",
@@ -5933,36 +5843,6 @@
       "source": "NOAA NDBC",
       "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=15009",
       "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/15009.txt"
-    },
-    {
-      "id": "45135",
-      "name": "Prince Edward Pt",
-      "owner": "Environment and Climate Change Canada",
-      "latitude": 43.78,
-      "longitude": -76.87,
-      "has_wave_feed": true,
-      "has_significant_wave_height": true,
-      "has_wave_period": true,
-      "has_wave_direction": false,
-      "has_wind_data": true,
-      "has_wind_speed": true,
-      "has_wind_direction": true,
-      "has_wind_gust": true,
-      "wave_variables": [
-        "DPD",
-        "WVHT"
-      ],
-      "wind_variables": [
-        "GST",
-        "WDIR",
-        "WSPD"
-      ],
-      "has_spectral_wave_feed": false,
-      "has_standard_feed": true,
-      "recent_rows_checked": 12,
-      "source": "NOAA NDBC",
-      "station_url": "https://www.ndbc.noaa.gov/station_page.php?station=45135",
-      "observations_url": "https://www.ndbc.noaa.gov/data/realtime2/45135.txt"
     },
     {
       "id": "46014",
@@ -8627,8 +8507,8 @@
       "id": "42057",
       "name": "Western Caribbean - 195 NM WSW of Negril, Jamaica",
       "owner": "NDBC",
-      "latitude": 17.7305,
-      "longitude": -83.7534,
+      "latitude": 17.7113,
+      "longitude": -83.7573,
       "has_wave_feed": true,
       "has_significant_wave_height": true,
       "has_wave_period": true,
